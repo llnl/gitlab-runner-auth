@@ -1,4 +1,4 @@
 -r requirements.txt
-pytest==5.0.1
+pytest==9.0.3
 httmock==1.4.0
 archspec==0.1.2
